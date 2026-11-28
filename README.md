@@ -2,7 +2,7 @@
 
 Original game by Ryan van Zeben. Farm under a dome on Mars, hold it against insect raids at dusk, and fight your way *up* into their hive.
 
-**Play:** https://aria-zeeby.github.io/mars-farm/ (desktop Chrome / Firefox)
+**Play:** https://vanzeben.github.io/mars-farm/ (desktop Chrome / Firefox)
 
 - Engine: Godot 4.6.2, GDScript, 2D, Compatibility renderer, single-threaded web export.
 - Checks: `tools/check.sh` (headless import, `tests/test_*.gd`, `--smoke`).
