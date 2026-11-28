@@ -1,6 +1,6 @@
 # Manual playtest checklist (title → farm → raid → hive → back)
 
-Automated version: `tests/test_flow.gd` (run by `./tools/check.sh`). Open https://aria-zeeby.github.io/mars-farm in Chrome/Firefox.
+Automated version: `tests/test_flow.gd` (run by `./tools/check.sh`). Open https://vanzeben.github.io/mars-farm in Chrome/Firefox.
 
 1. [ ] Title loads with no console errors; click **Play** → farm appears, HUD shows credits and sol.
 2. [ ] Move with WASD/arrows, dodge with Space; camera follows and stops at the map edges.

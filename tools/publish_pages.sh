@@ -2,7 +2,7 @@
 # Export the web build and force-publish it to the gh-pages branch (GitHub Pages).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-REPO="${REPO:-https://github.com/Aria-Zeeby/mars-farm}"
+REPO="${REPO:-https://github.com/vanZeben/mars-farm}"
 ./tools/export_web.sh
 SHA=$(git rev-parse --short HEAD)
 TMP=$(mktemp -d)
